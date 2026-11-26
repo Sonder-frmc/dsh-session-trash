@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Recycle bin",
+    "description": "Move sessions to the recycle bin, restore them, delete session logs and projection caches permanently, or delete a workspace together with its disk directory."
+  }
+}

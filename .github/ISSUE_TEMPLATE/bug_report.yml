@@ -1,0 +1,96 @@
+name: Bug report
+description: 报告一个可复现的问题（不含安全漏洞）
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **安全漏洞请不要用这个表单**，见 [SECURITY.md](https://github.com/Sonder-frmc/dsh-session-trash/blob/main/SECURITY.md)。
+
+        提问前请先看 [SUPPORT.md](https://github.com/Sonder-frmc/dsh-session-trash/blob/main/SUPPORT.md) 里的错误对照表。
+  - type: input
+    id: dsh-version
+    attributes:
+      label: DSH 版本
+      placeholder: "例如：桌面端 1.x"
+    validations:
+      required: true
+  - type: input
+    id: plugin-version
+    attributes:
+      label: 本插件版本
+      description: "`plugins/session-trash/package.json` 里的 version"
+      placeholder: "1.1.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: entry
+    attributes:
+      label: 出问题的入口
+      options:
+        - 会话右键 →「移入回收站」
+        - 回收站面板 → 单条「彻底删除」
+        - 回收站面板 →「彻底删除选中」
+        - 工作区右键 →「删除工作区」
+        - 左栏回收站图标 / 面板显示
+        - 确认语 / 30 天免输
+        - 安装 / 挂载 / 启动
+        - 其它
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望发生什么
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际发生什么
+      description: 界面提示原文，或宿主路由返回的 error（如 `not-archived`、`outside-root`）
+    validations:
+      required: true
+  - type: dropdown
+    id: destructive
+    attributes:
+      label: 是否涉及不可逆删除（会话日志 / 工作区目录）
+      options:
+        - "否：只是显示或归档问题"
+        - "是：涉及彻底删除或删除工作区（已先备份）"
+        - "是：涉及彻底删除或删除工作区（未备份）"
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 宿主日志
+      description: 以 `session-trash` 开头的行。**贴之前请脱敏**：不要贴真实会话 id、真实工作区路径或 token。
+      render: text
+    validations:
+      required: false
+  - type: textarea
+    id: selfcheck
+    attributes:
+      label: 自检结果（可选但很有帮助）
+      description: 在本仓库根目录跑 5 条自检并贴输出
+      render: text
+      placeholder: |
+        node --check plugins\session-trash\lib\index.js
+        node --check plugins\session-trash\lib\client.js
+        node plugins\session-trash\scripts\dump-locale.js --check
+        node tests\host.test.js
+        node tests\client.test.js
+    validations:
+      required: false

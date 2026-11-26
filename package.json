@@ -1,0 +1,26 @@
+{
+  "name": "dsh-session-trash",
+  "private": true,
+  "type": "module",
+  "description": "Repository root for the session-trash DSH plugin. The plugin itself lives in plugins/session-trash.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sonder-frmc/dsh-session-trash.git"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node tests/host.test.js && node tests/client.test.js",
+    "test:host": "node tests/host.test.js",
+    "test:client": "node tests/client.test.js",
+    "check:syntax": "node --check plugins/session-trash/lib/index.js && node --check plugins/session-trash/lib/client.js",
+    "check:locale": "node plugins/session-trash/scripts/dump-locale.js --check",
+    "check": "npm run check:syntax && npm run check:locale && npm test"
+  },
+  "devDependencies": {
+    "react": "18.3.1",
+    "react-test-renderer": "18.3.1"
+  }
+}

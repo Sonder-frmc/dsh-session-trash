@@ -1,0 +1,23 @@
+name: Feature request
+description: 提一个新功能或改进建议
+title: "[feat] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你想解决什么问题
+      description: 先说场景，再说方案。例如「我在 10 个工作区之间来回切，找不到上周删掉的会话」。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 你设想的方案
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: |
+        提醒：本插件的核心不变式是「**只有宿主确认真的删掉了文件，才计入已删除**」。
+        任何会让界面在磁盘未变时报告成功的方案都会被拒绝，请在提案里说明你的方案如何保持这条不变式。

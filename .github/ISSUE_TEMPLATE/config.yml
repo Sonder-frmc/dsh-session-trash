@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安全漏洞（私密报告）
+    url: https://github.com/Sonder-frmc/dsh-session-trash/security/advisories/new
+    about: 请不要用公开 issue 报告安全问题。这个插件会永久删除文件，安全问题优先处理。
+  - name: 使用问题 / 报错对照
+    url: https://github.com/Sonder-frmc/dsh-session-trash/blob/main/SUPPORT.md
+    about: 装不上、删不掉、报错含义，先看这一页。
