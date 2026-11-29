@@ -30,11 +30,11 @@
 
 | 会话右键 →「移入回收站」 | 工作区右键 →「删除工作区」 |
 |---|---|
-| ![会话右键菜单里的「移入回收站」，左栏同时出现「回收站」入口](docs/screenshots/01-move-to-trash.png) | ![删除工作区确认框：红色警示、工作区名与磁盘路径、对话数、删除范围、确认语输入](docs/screenshots/02-delete-workspace.png) |
+| ![会话右键菜单里的「移入回收站」，左栏同时出现「回收站」入口](plugins/session-trash/screenshots/01-move-to-trash.png) | ![删除工作区确认框：红色警示、工作区名与磁盘路径、对话数、删除范围、确认语输入](plugins/session-trash/screenshots/02-delete-workspace.png) |
 
 | 回收站面板 | 彻底删除对话 |
 |---|---|
-| ![回收站面板：按工作区分组、勾选单条、顶部批量条（取消全选 / 恢复选中 / 彻底删除选中）](docs/screenshots/03-trash-panel.png) | ![彻底删除确认框：红色警示、删除范围、待删对话列表、确认语输入与「重新输入确认」](docs/screenshots/04-delete-sessions.png) |
+| ![回收站面板：按工作区分组、勾选单条、顶部批量条（取消全选 / 恢复选中 / 彻底删除选中）](plugins/session-trash/screenshots/03-trash-panel.png) | ![彻底删除确认框：红色警示、删除范围、待删对话列表、确认语输入与「重新输入确认」](plugins/session-trash/screenshots/04-delete-sessions.png) |
 
 > 截图为 DSH 桌面版真实界面；工作区名、对话标题与磁盘路径取自使用现场。
 
